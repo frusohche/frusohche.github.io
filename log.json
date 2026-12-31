@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-30",
+    "summary": "Mostly a Trading Routine day, with a quick update to Planner.",
+    "items": [
+      "Trading Routine: 7 commits",
+      "Planner: 1 commit"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "summary": "Mostly a Trading Routine day, with a quick update to Planner.",
     "items": [
@@ -454,14 +462,6 @@
       "DJ: 4 commits \u2014 added the DJ board with per-deck EQ, filter, echo, stems and Auto/Manual mixing, plus scrolling waveforms and an Ambition-branded restyle",
       "Planner: 3 commits",
       "Trading Routine: 2 commits"
-    ]
-  },
-  {
-    "date": "2026-10-31",
-    "summary": "Heads-down day on Tax, with a couple of updates to Planner.",
-    "items": [
-      "Tax: 13 commits",
-      "Planner: 2 commits"
     ]
   }
 ]
