@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-01",
+    "summary": "New Year's Day: mostly Trading Routine, plus a quick update to Planner.",
+    "items": [
+      "Trading Routine: 3 commits",
+      "Planner: 1 commit"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "summary": "Mostly a Trading Routine day to close out the year, with a quick update to Planner.",
     "items": [
@@ -453,14 +461,6 @@
     "items": [
       "Trading Routine: 7 commits",
       "Planner: 5 commits"
-    ]
-  },
-  {
-    "date": "2026-11-02",
-    "summary": "Mostly a Trading Routine day, with a couple of updates to Planner.",
-    "items": [
-      "Trading Routine: 7 commits",
-      "Planner: 2 commits"
     ]
   }
 ]
